@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# hms 1.1.4.9029
+
+## Chore
+
+- Auto-update from GitHub Actions (#244).
+
+
 # hms 1.1.4.9028
 
 ## Chore
