@@ -1,5 +1,42 @@
 # Changelog
 
+## hms 1.1.4.9029
+
+### Chore
+
+- Auto-update from GitHub Actions
+  ([\#244](https://github.com/tidyverse/hms/issues/244)).
+
+## hms 1.1.4.9028
+
+### Chore
+
+- Auto-update from GitHub Actions
+  ([\#241](https://github.com/tidyverse/hms/issues/241)).
+
+## hms 1.1.4.9027
+
+### Chore
+
+- Auto-update from GitHub Actions
+  ([\#239](https://github.com/tidyverse/hms/issues/239)).
+
+## hms 1.1.4.9026
+
+### Chore
+
+- Auto-update from GitHub Actions
+  ([\#237](https://github.com/tidyverse/hms/issues/237)).
+
+### Continuous integration
+
+- Run coverage checks after pkgdown push.
+
+### Uncategorized
+
+- Feat(ci): Render `README.md` and `index.md` in CI
+  (cynkra/cynkratemplate#118).
+
 ## hms 1.1.4.9025
 
 ### Documentation
