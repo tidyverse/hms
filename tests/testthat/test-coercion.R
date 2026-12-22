@@ -46,6 +46,14 @@ test_that("coercion in", {
   expect_error(hms::as_hms(x))
 })
 
+test_that("coercion in preserves names (#247)", {
+  expect_identical(as_hms(c(a = 1L)), as_hms(c(a = 1)))
+  expect_identical(names(as_hms(c(a = 1L, b = 2L))), c("a", "b"))
+  expect_identical(names(as_hms(c(a = 1L, 2L))), c("a", ""))
+  expect_identical(names(as_hms(c(a = 1L)[0])), character())
+  expect_null(names(as_hms(1L)))
+})
+
 test_that("coercion out", {
   expect_identical(as.character(hms(56, 34, 12)), "12:34:56")
   expect_identical(as.character(hms(NA)), NA_character_)

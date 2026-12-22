@@ -66,7 +66,9 @@ vec_cast.double.hms <- function(x, to, ...) vec_data(x)
 
 #' @method vec_cast.hms integer
 #' @export
-vec_cast.hms.integer <- function(x, to, ...) new_hms(as.numeric(x))
+vec_cast.hms.integer <- function(x, to, ...) {
+  new_hms(vec_set_names(as.numeric(x), names(x)))
+}
 
 #' @method vec_cast.integer hms
 #' @export
